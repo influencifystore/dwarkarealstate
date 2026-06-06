@@ -1,0 +1,16 @@
+{
+  "name": "propvista-realty",
+  "type": "module",
+  "engines": {
+    "node": "20.x",
+    "pnpm": ">=7.0.0"
+  },
+  "scripts": {
+    "dev": "cd src/frontend && pnpm dev",
+    "build": "cd src/frontend && pnpm build",
+    "preview": "cd src/frontend && pnpm preview"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.4"
+  }
+}
